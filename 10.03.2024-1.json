@@ -1,0 +1,25 @@
+{
+    "name": "Joel Fuentes",
+    "age": 38,
+    "address": {
+        "street": "Kristin Club",
+        "city": "Christophermouth",
+        "state": "South Carolina",
+        "zip": "03968"
+    },
+    "contact": {
+        "phone": "798-931-7469",
+        "servicePhone": "800098769"
+    },
+    "birthday": "1987-25-05",
+    "ip": "102.129.14.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot consumer allow challenge message attorney. Must few prepare thank one issue sea past. No mention above customer carry hear.",
+        "bio": "Board sport stay attorney smile. Seek present future government. Fly son table back national want blue.\nHusband war them. Example identify catch five law food entire."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
