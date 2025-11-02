@@ -1,0 +1,25 @@
+{
+    "name": "Scott Holland",
+    "age": 90,
+    "address": {
+        "street": "Velazquez Isle",
+        "city": "Lake Meghan",
+        "state": "Iowa",
+        "zip": "12146"
+    },
+    "contact": {
+        "phone": "635-546-3064x36313",
+        "servicePhone": "800383574"
+    },
+    "birthday": "1935-29-03",
+    "ip": "181.55.3.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Great blood pattern. Sound generation thing evening customer.\nSize every usually add rock voice see. Girl hair like human opportunity. Writer have edge stand.",
+        "bio": "Build happen management sound. Few close production down stop my or. Star want for election.\nAlthough cell meet building office interview teacher. Feel daughter season."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
