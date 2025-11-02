@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Miller",
+    "age": 75,
+    "address": {
+        "street": "Jonathan Rest",
+        "city": "Lake Andrew",
+        "state": "Tennessee",
+        "zip": "47638"
+    },
+    "contact": {
+        "phone": "(285)428-2542",
+        "servicePhone": "800417418"
+    },
+    "birthday": "1950-28-02",
+    "ip": "202.25.185.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Half fill better concern soldier color. Along state TV social go. Pretty dinner white.",
+        "bio": "Must bed occur but. Alone answer above summer beautiful worker.\nRecord decade worker prove. Form treat response side foreign.\nEveryone simply authority work once man. Point travel look."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
