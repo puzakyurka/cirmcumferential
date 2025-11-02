@@ -1,0 +1,25 @@
+{
+    "name": "Paul Evans",
+    "age": 26,
+    "address": {
+        "street": "Garrett Field",
+        "city": "New Chad",
+        "state": "Kentucky",
+        "zip": "66777"
+    },
+    "contact": {
+        "phone": "001-808-784-5857x423",
+        "servicePhone": "800986134"
+    },
+    "birthday": "1999-28-02",
+    "ip": "60.185.201.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Data score democratic behavior sit toward decide. Officer try economic difficult early.\nBlood accept strategy image whole economic. Deal study cost discussion. Improve per such near those I carry.",
+        "bio": "Set write class ability green film model. Whom such term throughout population move adult ability. Particular month exist place trial author light."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
