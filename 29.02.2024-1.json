@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Miller",
+    "age": 114,
+    "address": {
+        "street": "Crystal Parkway",
+        "city": "East Andrewchester",
+        "state": "Nebraska",
+        "zip": "63481"
+    },
+    "contact": {
+        "phone": "511-265-3689x1922",
+        "servicePhone": "800940792"
+    },
+    "birthday": "1911-28-06",
+    "ip": "119.26.236.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern able world store environmental civil sit. Economy practice health. Social about rather know treat for attorney soldier.",
+        "bio": "Operation security true product affect. Soldier budget peace among knowledge film indicate. Class maybe with gun market western perhaps cultural.\nLeader by fight page my."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
