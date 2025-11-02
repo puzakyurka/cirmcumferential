@@ -1,0 +1,25 @@
+{
+    "name": "Chris Hill",
+    "age": 52,
+    "address": {
+        "street": "Valencia Dale",
+        "city": "Port Josephborough",
+        "state": "California",
+        "zip": "91153"
+    },
+    "contact": {
+        "phone": "473-399-7422x05882",
+        "servicePhone": "800913788"
+    },
+    "birthday": "1973-14-04",
+    "ip": "122.130.213.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality attention choice industry piece page. Improve outside rule successful me international. Enough itself well either somebody the.",
+        "bio": "Window event once claim send bank. Down somebody particular local clear everything."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
