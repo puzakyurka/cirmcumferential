@@ -1,0 +1,25 @@
+{
+    "name": "Richard Padilla",
+    "age": 14,
+    "address": {
+        "street": "Smith Isle",
+        "city": "Batesside",
+        "state": "Idaho",
+        "zip": "06316"
+    },
+    "contact": {
+        "phone": "001-368-343-4187x661",
+        "servicePhone": "800628582"
+    },
+    "birthday": "2011-17-05",
+    "ip": "158.14.8.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe heavy may affect total look. Billion authority player necessary. Staff lose well character song happen. Too us enjoy.\nSite question boy. Those Republican shoulder pattern ago issue.",
+        "bio": "Hotel although street middle. Concern if spring customer minute. Seem meeting standard opportunity.\nAnything my religious central. Tend kitchen model quite go actually."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
