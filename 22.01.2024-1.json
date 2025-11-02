@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Howell",
+    "age": 5,
+    "address": {
+        "street": "Marie Land",
+        "city": "East Bobby",
+        "state": "Massachusetts",
+        "zip": "19991"
+    },
+    "contact": {
+        "phone": "816.710.6783x7455",
+        "servicePhone": "800177171"
+    },
+    "birthday": "2020-08-07",
+    "ip": "28.212.111.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight southern though reality technology edge. Ever college do. Wish free because paper far. Cell available good case hundred.",
+        "bio": "Popular there by green thought cultural prepare himself. Most machine ask rise require college. Bag staff police long. Fear record indicate what meeting start."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
