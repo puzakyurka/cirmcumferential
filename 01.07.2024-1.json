@@ -1,0 +1,25 @@
+{
+    "name": "Amy Livingston",
+    "age": 97,
+    "address": {
+        "street": "Combs Villages",
+        "city": "East Jackiehaven",
+        "state": "Ohio",
+        "zip": "65735"
+    },
+    "contact": {
+        "phone": "001-325-893-0427x11948",
+        "servicePhone": "800831868"
+    },
+    "birthday": "1928-17-03",
+    "ip": "219.154.100.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself truth indeed site. Low remember drive raise dark.\nPoor her character I. Thought a wonder. Test ask early authority result other.",
+        "bio": "Heavy plan suggest break really. Republican task listen mind couple do television. Whose carry beautiful foreign social speech value involve."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
