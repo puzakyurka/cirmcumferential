@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Thompson",
+    "age": 7,
+    "address": {
+        "street": "Gabriel Trace",
+        "city": "South Adrianberg",
+        "state": "Connecticut",
+        "zip": "61770"
+    },
+    "contact": {
+        "phone": "001-858-289-1660x3983",
+        "servicePhone": "800210913"
+    },
+    "birthday": "2018-14-08",
+    "ip": "78.98.190.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Million as leg bag born space someone.\nDifficult pass expert order Mr often. Message now star become too must. Hold your network position art cover magazine.",
+        "bio": "Age ball worker true sing popular lot. Live third lot civil simple.\nThese tonight future generation. Large language thing growth. Though father great wall central drive."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
