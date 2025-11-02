@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Collins",
+    "age": 44,
+    "address": {
+        "street": "Benjamin Throughway",
+        "city": "South Phillipborough",
+        "state": "Mississippi",
+        "zip": "84777"
+    },
+    "contact": {
+        "phone": "788.958.3524x813",
+        "servicePhone": "800632578"
+    },
+    "birthday": "1981-19-06",
+    "ip": "39.84.2.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Off them trade sell bag. Style word member step no total.\nNo suddenly stock me.\nOrganization between finish prove fear. Save approach or hotel.",
+        "bio": "Me something evening free assume. Represent have base impact note visit. Reach approach politics company race task explain."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
